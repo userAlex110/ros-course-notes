@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="235" viewBox="0 0 850 235">
+<rect width="850" height="235" fill="#132e40" rx="14"/>
+<g font-family="monospace" font-size="18" fill="#edf7fa">
+<text x="26" y="38" fill="#76e0ce">01 / DETECTION    ·    course log excerpt    ·    metres</text>
+<text x="26" y="74">plane_height = 0.78     object_num = 2</text>
+<text x="26" y="107">[0] (1.10, 0.30, 0.99)     [1] (1.10, -0.20, 0.99)</text>
+<text x="26" y="156" fill="#76e0ce">02 / GRASP    ·    separate run</text>
+<text x="26" y="194">[OBJ_TO_GRAB] x = 1.09   y = 0.30   z = 0.84     [STEP_DONE]</text>
+</g></svg>
